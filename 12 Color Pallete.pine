@@ -1,0 +1,28 @@
+// 12 Colors on the Color Wheel 30 degree hue apart
+R   = #FF0000 //0, Red
+Rg  = #FF7F00 //30, Dark Orange
+RG  = #FFFF00 //60, Yellow
+rG  = #7FFF00 //90, Chartreuse
+G   = #00FF00 //120, Lime
+Gb  = #00FF7F //150, Spring Green
+GB  = #00FFFF //180, Aqua
+gB  = #007FFF //210, Dodger Blue
+B   = #0000FF //240, Blue
+Br  = #7F00FF //270, Electric Indigo
+BR  = #FF00FF //300, Magenta
+bR  = #FF007F //330, Deep Pink
+
+// 12 Colors on the Color Wheel 30 degree apart desaturated 20%
+// Generated from https://www.color-blindness.com/color-name-hue/
+R   = #FF3232 //Red Orange
+Rg  = #FF9532 //Neon Carrot
+RG  = #FFFF32 //Gorse
+rG  = #99FF32 //Green Yellow
+G   = #32FF32 //Harlequin
+Gb  = #32FF99 //Medium Spring Green
+GB  = #32FFFF //Cyan
+gB  = #3299FF //Vivid Sky Blue
+B   = #3232FF //Neon Blue
+Br  = #9932FF //Electric Violet
+BR  = #FF32FF //MagentaRazzle Dazzle Rose
+bR  = #FF3299 //Hot Pink

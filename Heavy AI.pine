@@ -1,0 +1,29 @@
+//@version=6
+
+// Color Palettes for Data Visualization
+// by Heavy.AI
+// https://www.heavy.ai/blog/12-color-palettes-for-telling-better-stories-with-your-data
+
+// Dutch Field
+// [#e60049", "#0bb4ff", "#50e991", "#e6d800", "#9b19f5", "#ffa300", "#dc0ab4", "#b3d4ff", "#00bfa0"]
+palette_dutchfield = array.from(color.new("#E60049", 0), // Razzmatazz
+                                color.new("#0BB4FF", 0), // Deep Sky Blue
+                                color.new("#50E991", 0), // Turquoise
+                                color.new("#E6D800", 0), // School Bus Yellow
+                                color.new("#9B19F5", 0), // Electric Purple
+                                color.new("#FFA300", 0), // Orange
+                                color.new("#DC0AB4", 0), // Hollywood Cerise
+                                color.new("#B3D4FF", 0), // Columbia Blue
+                                color.new("#00BFA0", 0)) // Caribbean Green
+
+// Spring Pastels
+// ["#fd7f6f", "#7eb0d5", "#b2e061", "#bd7ebe", "#ffb55a", "#ffee65", "#beb9db", "#fdcce5", "#8bd3c7"]
+palette_springpastels = array.from(color.new("#FD7F6F", 0), // Salmon
+                                   color.new("#7EB0D5", 0), // Seagull
+                                   color.new("#B2E061", 0), // Conifer
+                                   color.new("#BD7EBE", 0), // East Side
+                                   color.new("#FFB55A", 0), // Koromiko
+                                   color.new("#FFEE65", 0), // Laser Lemon
+                                   color.new("#BEB9DB", 0), // Melrose
+                                   color.new("#FDCCE5", 0), // Pig Pink
+                                   color.new("#8BD3C7", 0)) // Bermuda

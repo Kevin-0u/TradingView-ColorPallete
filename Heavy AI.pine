@@ -27,3 +27,16 @@ palette_springpastels = array.from(color.new("#FD7F6F", 0), // Salmon
                                    color.new("#BEB9DB", 0), // Melrose
                                    color.new("#FDCCE5", 0), // Pig Pink
                                    color.new("#8BD3C7", 0)) // Bermuda
+
+// Universal High Contrast Palette for Dark/Light Modes
+var color[] palette = array.from(
+     #F0F8FF  // 0: Pearl White   (Neutral)
+     #FFD700, // 1: Vivid Yellow  (Warm)
+     #007BFF, // 2: Electric Blue (Cool)
+     #FF1493, // 3: Deep Rose     (Hot)
+     #A5FF00, // 4: Spring Bud    (Acid/Cool)
+     #8A2BE2, // 5: Royal Purple  (Warm/Deep)
+     #00FFFF, // 6: Cyan          (Cool/Bright)
+     #FF00FF, // 7: Magenta       (Warm)
+     #FF8C00, // 8: Bright Orange (Warm)
+ )
